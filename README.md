@@ -1,74 +1,22 @@
-<p align="center">
-  <img src="https://images3.alphacoders.com/131/thumb-1920-1310203.png" alt="Banner" />
-</p>
+# Ansh Kalwar
 
-# Hi 👋, I'm Ansh Kalwar
+I’m a B.Tech Computer Science student at Vishwakarma Institute of Technology, Pune, specializing in Cybersecurity & Blockchain Technology (expected May 2028). I build Python backends and applied AI systems, with a particular interest in how to test them and keep them reliable.
 
-<p align="center">
-  <a href="https://github.com/aixensosuke"><img alt="Profile" src="https://komarev.com/ghpvc/?username=aixensosuke&label=Profile%20views&color=0e75b6&style=flat" /></a>
-  &nbsp;
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img alt="Trophies" src="https://github-profile-trophy.vercel.app/?username=aixensosuke&theme=onedark" /></a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/ansh-kalwar-25a432331) · [GitHub repositories](https://github.com/aixensosuke?tab=repositories)
 
-## About Me
-I’m Ansh — an undergraduate B.Tech (CS) student passionate about IoT, Cybersecurity, Blockchain and Backend development. I love building hardware + software projects that solve real-world prob[...]
+## Selected projects
 
-- 🔭 Currently working on: **Electricity generation with Archimedes wind turbine + solar panels**
-- 🌱 Learning: **Backend systems**, **Blockchain development**, and **secure IoT architectures**
-- 👯 Open to: Collaboration on hardware-software projects, IoT systems, and blockchain experiments
-- 📫 Reach me: [kalwaransh07@gmail.com](mailto:kalwaransh07@gmail.com)
-- 🔗 LinkedIn: https://www.linkedin.com/in/ansh-kalwar-25a432331
-- ⚡ Fun: Always prototyping — sensors, microcontrollers, and power systems are my playground
+| Project | What I built |
+| --- | --- |
+| **CyberGuard-IR** | An offline incident-triage prototype that detects anomalies in telemetry and generates response playbooks without sending data to an external service. I extracted time-series features with tsfresh, compared five PyOD models, tracked experiments in MLflow, and served the workflow with FastAPI and Docker. In the project evaluation, it recorded an **8.3% false-positive rate** and **latency under 4.7 minutes**. |
+| **E-commerce analytics dashboard** | A React dashboard and FastAPI services that combine PostgreSQL sales records and MongoDB documents. I integrated Gemini through LangChain to turn sales trends into plain-language insights. |
+| **Team Solflow · Renewable energy IoT** | A solar-and-wind prototype with custom tracking and a mobile interface for monitoring power output and efficiency. **Smart India Hackathon 2025 national finalist.** |
+| **Multi-robot navigation · IIT Bombay e-Yantra** | Worked on navigation pipelines in C++, ROS 2 and Gazebo for the Strata Cobot theme. |
 
----
+## Tools I use
 
-## Technologies & Tools
-Here are the languages, frameworks, and tools I use frequently:
+- **Backend and data:** Python, SQL, FastAPI, REST APIs, PostgreSQL, MongoDB
+- **Applied AI:** PyTorch, scikit-learn, LangGraph, LangChain, Ollama, RAG, MLflow
+- **Engineering:** Git, Docker, JavaScript, React, C++, ROS 2, Gazebo
 
-- Hardware & Embedded: Arduino, ESP32, sensors, Raspberry Pi
-- Backend & Web: Node.js, Express, REST APIs
-- Blockchain & Security: Solidity basics, smart contracts, cybersecurity fundamentals
-- Dev & Infra: Git, Docker, Linux, CI/CD basics
-- Languages: C/C++, Python, JavaScript
-
-<p align="left">
-  <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"><img alt="Arduino" src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" width="36" height="36" /></a>
-  <img alt="ESP32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/raspberrypi/raspberrypi-original.svg" width="36" height="36" />
-  <img alt="Python" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="36" height="36" />
-  <img alt="JavaScript" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="36" height="36" />
-  <img alt="Node.js" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="36" height="36" />
-  <img alt="Docker" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="36" height="36" />
-</p>
-
----
-
-## Selected Projects
-Explore my repositories to see full details and code. (You can also find more on my GitHub profile.)
-
-- IoT Energy Monitoring — sensor network for solar + wind power (hardware + backend)
-- Archimedes Wind Turbine Prototype — mechanical + electronics prototype, performance logs
-- Smart Metering & Data Logger — embedded logger with remote upload to server
-- Blockchain experiments — small smart-contract demos and writeups
-
-Visit my repos: https://github.com/aixensosuke
-
----
-
-## GitHub Stats
-<p align="left">
-  <img alt="Ansh's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=aixensosuke&show_icons=true&theme=github_dark" />
-  &nbsp;
-  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aixensosuke&layout=compact&theme=github_dark" />
-</p>
-
----
-
-## How to collaborate
-If you'd like to work together:
-- Email me at kalwaransh07@gmail.com
-- Message on LinkedIn: https://www.linkedin.com/in/ansh-kalwar-25a432331
-- Open an issue or PR on any of my repos — I'm happy to review and contribute
-
----
-
-Thanks for stopping by — let's build something meaningful!
+I’m open to internships in **AI/ML engineering, backend development, and DevOps** in Pune or remotely. [Message me on LinkedIn](https://www.linkedin.com/in/ansh-kalwar-25a432331).
