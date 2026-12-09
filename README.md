@@ -8,7 +8,7 @@ I’m a B.Tech Computer Science student at Vishwakarma Institute of Technology, 
 
 | Project | What I built |
 | --- | --- |
-| **CyberGuard-IR** | An offline incident-triage prototype that detects anomalies in telemetry and generates response playbooks without sending data to an external service. I extracted time-series features with tsfresh, compared five PyOD models, tracked experiments in MLflow, and served the workflow with FastAPI and Docker. In the project evaluation, it recorded an **8.3% false-positive rate** and **latency under 4.7 minutes**. |
+| **[CyberGuard-IR](https://github.com/aixensosuke/Cyber-guard)** | An offline incident-triage prototype that detects anomalies in telemetry and generates response playbooks without sending data to an external service. I extracted time-series features with tsfresh, compared five PyOD models, tracked experiments in MLflow, and served the workflow with FastAPI and Docker. In the project evaluation, it recorded an **8.3% false-positive rate** and **latency under 4.7 minutes**. |
 | **E-commerce analytics dashboard** | A React dashboard and FastAPI services that combine PostgreSQL sales records and MongoDB documents. I integrated Gemini through LangChain to turn sales trends into plain-language insights. |
 | **Team Solflow · Renewable energy IoT** | A solar-and-wind prototype with custom tracking and a mobile interface for monitoring power output and efficiency. **Smart India Hackathon 2025 national finalist.** |
 | **Multi-robot navigation · IIT Bombay e-Yantra** | Worked on navigation pipelines in C++, ROS 2 and Gazebo for the Strata Cobot theme. |
