@@ -13,6 +13,10 @@ I’m a B.Tech Computer Science student at Vishwakarma Institute of Technology, 
 | **Team Solflow · Renewable energy IoT** | A solar-and-wind prototype with custom tracking and a mobile interface for monitoring power output and efficiency. **Smart India Hackathon 2025 national finalist.** |
 | **Multi-robot navigation · IIT Bombay e-Yantra** | Worked on navigation pipelines in C++, ROS 2 and Gazebo for the Strata Cobot theme. |
 
+## Open-source work
+
+- **[OCRmyPDF #1817](https://github.com/ocrmypdf/OCRmyPDF/pull/1817)** (open): Submitted a reproducibility fix based on [the issue reporter’s finding](https://github.com/ocrmypdf/OCRmyPDF/issues/1809). Local tests showed that archives of an unchanged tag stayed byte-identical after the branch moved. The pull request documents the test scope and AI assistance.
+
 ## Tools I use
 
 - **Backend and data:** Python, SQL, FastAPI, REST APIs, PostgreSQL, MongoDB
