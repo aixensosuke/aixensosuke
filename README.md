@@ -15,7 +15,7 @@ I’m a B.Tech Computer Science student at Vishwakarma Institute of Technology, 
 
 ## Open-source work
 
-- **[OCRmyPDF #1817](https://github.com/ocrmypdf/OCRmyPDF/pull/1817)** (open): Submitted a reproducibility fix based on [the issue reporter’s finding](https://github.com/ocrmypdf/OCRmyPDF/issues/1809). Local tests showed that archives of an unchanged tag stayed byte-identical after the branch moved. The pull request documents the test scope and AI assistance.
+- **[OCRmyPDF #1817](https://github.com/ocrmypdf/OCRmyPDF/pull/1817)**: Proposed and locally tested a fix for source archives whose checksums changed even when the release tag hadn’t moved. The maintainer committed a broader fix and credited the proposal in the [upstream commit](https://github.com/ocrmypdf/OCRmyPDF/commit/9fdc338a600e40e836da86284b4c6424bbc5dd06) and [release notes commit](https://github.com/ocrmypdf/OCRmyPDF/commit/78a4f80f037014be34acb33fc9e19e449937fdc3). The original PR was closed without merging.
 
 ## Tools I use
 
